@@ -1,18 +1,4 @@
-# Helldivers 2 Deployment Bot — Architecture Case Study
-
-**Portfolio showcase · source code not included · Edin Saric**
-
-A production Discord bot built for a Helldivers 2 gaming community. This repository documents the system design, data flows, and selected implementation patterns — without publishing the full runnable codebase.
-
----
-
-## Executive summary
-
-| | |
-|---|---|
-| **Problem** | A large Discord community needed reliable tooling to schedule group missions, form ad-hoc squads in real time, document completed ops, and recognize active members — without constant manual moderator work. |
-| **Solution** | A TypeScript Discord bot with feature-based architecture, MySQL persistence, cron-driven lifecycle automation, and rich interaction flows (buttons, modals, slash commands). |
-| **Scale** | Production bot for a Helldivers 2 Discord community running **100+ deployments per week**, plus a persistent hot-drop queue, register review workflows, ticket systems, and dynamic voice channels. |
+h+ deployments per week**, plus a persistent hot-drop queue, register review workflows, ticket systems, and dynamic voice channels. |
 | **Role** | End-to-end design and implementation by Edin Saric: architecture, database schema, Discord UX, scheduling, and production operations. |
 
 ### Core capabilities
@@ -190,8 +176,6 @@ Coordinated large-scale ops variant with strike protocol and embed throttling.
 
 ![Hot drop queue in strike mode](screenshots/strike-mode.png)
 
-Optional: link a short screen recording (Loom/YouTube) here after recording.
-
 ---
 
 ## Design decisions & tradeoffs
@@ -224,7 +208,3 @@ Optional: link a short screen recording (Loom/YouTube) here after recording.
 This is not open source. The full application source is withheld; this case study is published to demonstrate engineering capability.
 
 ---
-
-## LinkedIn
-
-Ready-to-use post copy and carousel outline: [LINKEDIN.md](LINKEDIN.md)
